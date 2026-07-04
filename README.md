@@ -4,6 +4,8 @@ Cadence reads your inbox, decides which emails actually need action, and turns t
 
 It runs as a multi-user web app: each person signs in with their own Microsoft (Outlook) account and only ever sees their own data.
 
+![Cadence demo — generate an AI daily schedule, tick blocks done, and auto-plan study time before an exam](docs/cadence-demo.gif)
+
 > **Two branches, two email providers** — see [Branches](#-branches) below.
 > - **`main`** → Microsoft 365 / **Outlook** (Microsoft Graph). The current, deploy-ready, multi-tenant app at https://cadence-tf1v.onrender.com/.
 > - **`google-version`** → the original **Gmail + Google Calendar** prototype (single user).
